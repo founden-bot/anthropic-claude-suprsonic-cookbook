@@ -1,0 +1,10 @@
+[project]
+name = "anthropic-claude-suprsonic-cookbook"
+version = "0.1.0"
+description = "Anthropic Claude tool_use and remote MCP cookbooks for Suprsonic"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.52.0",
+    "httpx>=0.27.0",
+    "suprsonic>=0.3.7",
+]

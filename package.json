@@ -1,0 +1,13 @@
+{
+  "name": "anthropic-claude-suprsonic-cookbook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "node typescript/smoke.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "suprsonic": "^0.3.4"
+  }
+}
