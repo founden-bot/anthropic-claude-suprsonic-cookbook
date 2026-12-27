@@ -1,0 +1,21 @@
+{
+  "name": "suprsonic",
+  "version": "1.0.0",
+  "description": "Connect Claude Code to Suprsonic's 28 live web search, anti-bot scraping, YouTube/TikTok video, website screenshot, TTS, and B2B enrichment tools via hosted Streamable HTTP MCP.",
+  "author": {
+    "name": "Suprsonic",
+    "url": "https://suprsonic.ai/briefs/claude"
+  },
+  "homepage": "https://suprsonic.ai/briefs/claude",
+  "repository": "https://github.com/founden-bot/anthropic-claude-suprsonic-cookbook",
+  "keywords": [
+    "claude-code",
+    "mcp",
+    "web-scraping",
+    "google-serp",
+    "youtube-transcript",
+    "screenshot",
+    "tts",
+    "suprsonic"
+  ]
+}
