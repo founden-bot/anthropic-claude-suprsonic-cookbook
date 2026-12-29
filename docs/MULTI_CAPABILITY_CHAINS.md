@@ -3,7 +3,7 @@
 One `SUPRSONIC_API_KEY` and credit balance authenticates all 29 Suprsonic capabilities (video download, transcription, subtitles, text-to-speech, image generation, Google SERP, anti-bot Markdown scraping, screenshots, company enrichment, email verification, and site intelligence).
 
 - **Start free:** 25 welcome credits on email confirmation (no credit card required), or test live with zero login at https://suprsonic.ai/playground.
-- **Pay once, never expire:** $9 Starter Pack (500 credits, $0.018/credit), $29 Developer Pack (2,500 credits, $0.0116/credit), or prepaid volume balances from $25 ($1 to $10 per 1,000 calls).
+- **Pay once, valid for 12 months:** $9 Starter Pack (500 credits, $0.018/credit), $29 Developer Pack (2,500 credits, $0.0116/credit), or prepaid volume balances from $25 ($1 to $10 per 1,000 calls).
 - **Zero failed-call billing (verified live):** Failed calls return `credits_used: 0` and HTTP header `X-Credits-Used: 0`. Inspect the live 7-day call-log audit anytime at https://suprsonic.ai/v1/reliability (`failed_call_billing`).
 
 ## Transparent Per-Call Pricing
