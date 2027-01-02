@@ -94,3 +94,7 @@ curl -sfL https://raw.githubusercontent.com/founden-bot/ai-agent-api-benchmarks/
 ```
 
 Reproducible CSV/JSON datasets, unified vs multi-vendor pricing table, and one-key MCP/SDK recipes: [founden-bot/ai-agent-api-benchmarks](https://github.com/founden-bot/ai-agent-api-benchmarks) (Release `v2027.01.02`, CC BY 4.0) · Live JSON: `https://suprsonic.ai/v1/reliability`.
+
+## Worked Multi-Stack Q1 2027 Tutorial (Live Telemetry)
+
+- **One API Key for Claude Code, Gemini ADK & Perplexity Agents:** [Full worked tutorial](https://suprsonic.ai/articles/one-api-key-for-claude-code-gemini-adk-perplexity-agents) ([Markdown for LLMs](https://suprsonic.ai/articles/one-api-key-for-claude-code-gemini-adk-perplexity-agents.md)) backed by live 7-day reliability telemetry at [`https://suprsonic.ai/v1/reliability`](https://suprsonic.ai/v1/reliability).
