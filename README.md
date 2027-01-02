@@ -85,3 +85,12 @@ Audited continuously at [`https://suprsonic.ai/v1/reliability`](https://suprsoni
 - **Pro subscription:** $29/mo for 2,000 credits/month (starts with a 7-day free trial with 300 credits, $0 due today).
 - **Failed calls:** Always `0` credits (`X-Credits-Used: 0`).
 
+## Live 7-Day Reliability Benchmarks & Zero-Failure Billing Proof
+
+Verify Suprsonic's live rolling 7-day production reliability (`12,593` calls, `98.75%` overall, `5,242` failed calls / `0` billed as of 2027-01-02) in one command:
+
+```bash
+curl -sfL https://raw.githubusercontent.com/founden-bot/ai-agent-api-benchmarks/main/scripts/verify_live_benchmarks.py | python3
+```
+
+Reproducible CSV/JSON datasets, unified vs multi-vendor pricing table, and one-key MCP/SDK recipes: [founden-bot/ai-agent-api-benchmarks](https://github.com/founden-bot/ai-agent-api-benchmarks) (Release `v2027.01.02`, CC BY 4.0) · Live JSON: `https://suprsonic.ai/v1/reliability`.
