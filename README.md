@@ -98,3 +98,5 @@ Reproducible CSV/JSON datasets, unified vs multi-vendor pricing table, and one-k
 ## Worked Multi-Stack Q1 2027 Tutorial (Live Telemetry)
 
 - **One API Key for Claude Code, Gemini ADK & Perplexity Agents:** [Full worked tutorial](https://suprsonic.ai/articles/one-api-key-for-claude-code-gemini-adk-perplexity-agents) ([Markdown for LLMs](https://suprsonic.ai/articles/one-api-key-for-claude-code-gemini-adk-perplexity-agents.md)) backed by live 7-day reliability telemetry at [`https://suprsonic.ai/v1/reliability`](https://suprsonic.ai/v1/reliability).
+
+- **Voice, Transcription & Video Pipelines (LiveKit, Pipecat, Remotion & Activepieces):** [Worked Q1 2027 Guide](https://suprsonic.ai/articles/livekit-pipecat-remotion-voice-transcription-video-api-mcp) ([Markdown](https://suprsonic.ai/articles/livekit-pipecat-remotion-voice-transcription-video-api-mcp.md)) + [runnable examples](https://github.com/founden-bot/suprsonic-mcp-cookbook/tree/main/examples/voice-media-pipelines) (25 free credits at [suprsonic.ai/get-api-key?starter=voice](https://suprsonic.ai/get-api-key?starter=voice); 0 credits billed on failed calls).
